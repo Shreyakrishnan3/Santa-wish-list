@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Santa's Wishlist 🎅</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <span class="header-icon">🎄</span>
+            <h1>Santa's Wishlist</h1>
+            <p>Make your Christmas wishes come true!</p>
+            <span class="header-icon">🎅</span>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Dear Santa, 🎅</h2>
+            <p>
+                I've been dreaming of these gifts this Christmas!
+                Here's my special wishlist.
+            </p>
+        </section>
+
+        <!-- Add Gift Section -->
+        <section class="gift-form">
+
+            <h2>🎁 Add a Gift</h2>
+
+            <form id="wishlistForm">
+
+                <label for="giftName">Gift Name</label>
+                <input
+                    type="text"
+                    id="giftName"
+                    placeholder="What do you wish for?"
+                    required
+                >
+
+                <label for="giftPrice">Price (₹)</label>
+                <input
+                    type="number"
+                    id="giftPrice"
+                    placeholder="Enter price"
+                    min="0"
+                    step="0.01"
+                    required
+                >
+
+                <label for="giftCategory">Category</label>
+                <select id="giftCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Books">Books</option>
+                    <option value="Toys">Toys</option>
+                    <option value="Others">Others</option>
+                </select>
+
+                <label for="giftPriority">Priority</label>
+                <select id="giftPriority" required>
+                    <option value="">Select Priority</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+
+                <button type="submit" class="add-btn">
+                    + Add to Wishlist 🎁
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Wishlist Section -->
+        <section class="wishlist">
+
+            <h2>✨ My Wishlist</h2>
+
+            <!-- Sorting and Filtering -->
+            <div class="wishlist-controls">
+
+                <select id="filterCategory">
+                    <option value="All">All Categories</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Books">Books</option>
+                    <option value="Toys">Toys</option>
+                    <option value="Others">Others</option>
+                </select>
+
+                <select id="sortWishlist">
+                    <option value="default">Default Order</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                    <option value="priority">Priority: High to Low</option>
+                </select>
+
+            </div>
+
+            <!-- Gift Cards Appear Here -->
+            <div id="giftList">
+
+                <p>Your wishlist is waiting for gifts!</p>
+
+            </div>
+
+        </section>
+
+        <!-- Budget Tracker -->
+        <section class="budget">
+
+            <h2>💰 Budget Tracker</h2>
+
+            <p>Total Wishlist Value</p>
+
+            <div class="budget-amount">
+                ₹<span id="totalBudget">0.00</span>
+            </div>
+
+            <p class="budget-note">
+                Your dream gifts, all in one place!
+            </p>
+
+        </section>
+
+        <!-- Nice or Naughty -->
+       
+<section class="behavior">
+
+    <h2>😇 Nice or Naughty?</h2>
+
+    <p>Santa wants to know how good you've been!</p>
+
+    <div class="nice-questions">
+
+        <label>
+            <input type="checkbox" class="nice-check">
+            ❤️ I helped someone today.
+        </label>
+
+        <label>
+            <input type="checkbox" class="nice-check">
+            🎁 I shared something with others.
+        </label>
+
+        <label>
+            <input type="checkbox" class="nice-check">
+            🌟 I was kind and respectful.
+        </label>
+
+    </div>
+
+    <div class="meter">
+        <div id="meterFill"></div>
+    </div>
+
+    <h3 id="meterScore">Nice List Progress: 0%</h3>
+
+    <p id="behaviorMessage">
+        Santa is watching! Make good choices! 🎅
+    </p>
+
+</section>
+
+        <!-- Send to Santa -->
+        <section class="send-section">
+
+            <div class="send-decoration">✉️ 🎄 🎅</div>
+
+            <h2>Ready to Send Your Wishes?</h2>
+
+            <p>Santa is waiting to see your Christmas wishlist!</p>
+
+            <button id="sendButton">
+                Send My Wishlist to Santa 🎅
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ and Christmas Magic ✨</p>
+        <p>May all your wishes come true!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
